@@ -1,0 +1,143 @@
+/* styles.css - Elegant Luxury Theme (Black + Gold) */
+
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #111;
+  color: #fff;
+}
+
+/* Header */
+.header {
+  background: #000;
+  padding: 20px 40px;
+}
+
+.logo {
+  color: #d4af37; /* Gold color */
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #d4af37; /* Gold hover */
+}
+
+/* Product Section */
+.product-section {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.product-section h2 {
+  margin-bottom: 40px;
+  font-size: 32px;
+  color: #d4af37;
+}
+
+.product-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  padding: 20px;
+}
+
+.product-card {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  border-color: #d4af37;
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 250px;
+  height: 250px;
+  border-radius: 8px;
+}
+
+.product-card h3 {
+  margin: 15px 0 8px;
+  font-size: 20px;
+  color: #d4af37;
+}
+
+.product-card p {
+  font-size: 14px;
+  color: #bbb;
+  margin-bottom: 15px;
+}
+
+.product-card button {
+  padding: 10px 15px;
+  border: none;
+  background: #d4af37;
+  color: #000;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.product-card button:hover {
+  opacity: 0.8;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #000;
+  margin-top: 40px;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .product-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .nav-links {
+    display: none;
+  }
+
+  .product-container {
+    grid-template-columns: 1fr;
+  }
+
+  .header {
+    text-align: center;
+  }
+}
